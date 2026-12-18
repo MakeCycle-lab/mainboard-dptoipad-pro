@@ -10,7 +10,7 @@ If the official link changes, search for the tool on the manufacturer's website.
 
 ## How to flash the firmware
 
-![BOOT button location](../photos/dptoipad-pro-ver260723-picture7.jpg)
+![BOOT button location](../photos/dptoipad-pro-ver260723-picture6.jpg)
 
 1. Install WCHISPStudio from the download page above and open it.
 2. Select the chip model `CH32X035`, choose the USB interface, then load the firmware file `dptoipad-pro-hw260723-sw260813.hex` from `code-firmware/`.
