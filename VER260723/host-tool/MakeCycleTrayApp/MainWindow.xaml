@@ -1,0 +1,49 @@
+<Window x:Class="HIDBrightnessControl.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="HID Brightness Control" 
+        Height="175" Width="300"
+        Icon="App.ico"
+        WindowStyle="None"
+        ResizeMode="NoResize"
+        ShowInTaskbar="False"
+        Topmost="True"
+        Background="#F5F5F5"
+        Deactivated="Window_Deactivated"
+        Loaded="Window_Loaded">
+    
+    <Border BorderBrush="#DDDDDD" BorderThickness="1" CornerRadius="8">
+        <Grid Margin="15">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <!-- 标题栏 -->
+            <Grid Grid.Row="0">
+                <TextBlock x:Name="TxtTitle" Text="Screen Brightness" FontWeight="SemiBold" Foreground="#333333" VerticalAlignment="Center"/>
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                     <CheckBox x:Name="ChkAutoStart" Content="Auto Start" FontSize="10" VerticalAlignment="Center" Margin="0,0,10,0" Checked="ChkAutoStart_Checked" Unchecked="ChkAutoStart_Unchecked"/>
+                     <Button x:Name="BtnLang" Content="中/En" FontSize="10" Padding="5,2" Click="BtnLang_Click" Background="Transparent" BorderBrush="#CCCCCC"/>
+                </StackPanel>
+            </Grid>
+
+            <!-- 亮度滑块 -->
+            <StackPanel Grid.Row="1" VerticalAlignment="Center">
+                <TextBlock x:Name="TxtBrightnessValue" Text="50%" HorizontalAlignment="Center" FontSize="24" FontWeight="Bold" Foreground="#007ACC" Margin="0,0,0,10"/>
+                <Slider x:Name="SldBrightness" Minimum="10" Maximum="255" Value="128" 
+                        TickFrequency="1" IsSnapToTickEnabled="True"
+                        ValueChanged="SldBrightness_ValueChanged"
+                        PreviewMouseUp="SldBrightness_PreviewMouseUp"/>
+            </StackPanel>
+
+            <!-- 状态栏 -->
+            <TextBlock Grid.Row="2" x:Name="TxtStatus" Text="Disconnected" FontSize="10" Foreground="Gray" HorizontalAlignment="Center" Margin="0,0,0,8"/>
+
+            <!-- 创作者信息 -->
+            <TextBlock Grid.Row="3" x:Name="TxtFooter" Text="MakeCycle HID Brightness Control" FontWeight="SemiBold" Foreground="#333333" HorizontalAlignment="Center" FontSize="10"/>
+        </Grid>
+    </Border>
+</Window>

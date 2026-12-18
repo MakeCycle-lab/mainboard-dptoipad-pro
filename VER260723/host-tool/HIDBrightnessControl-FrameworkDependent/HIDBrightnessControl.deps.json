@@ -1,0 +1,42 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0/win-x64",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {},
+    ".NETCoreApp,Version=v10.0/win-x64": {
+      "HIDBrightnessControl/1.0.0": {
+        "dependencies": {
+          "hidlibrary": "3.3.40"
+        },
+        "runtime": {
+          "HIDBrightnessControl.dll": {}
+        }
+      },
+      "hidlibrary/3.3.40": {
+        "runtime": {
+          "lib/netstandard2/HidLibrary.dll": {
+            "assemblyVersion": "3.2.49.0",
+            "fileVersion": "3.2.49.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "HIDBrightnessControl/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "hidlibrary/3.3.40": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-8KEiKYk4nmK3OyV+kQr8DwLcl8L+sPUPqENhtWTzQJrhFzGSaKe1F4VDG/bRBSfkbS0AxkM5+AN8xanxsAWfWA==",
+      "path": "hidlibrary/3.3.40",
+      "hashPath": "hidlibrary.3.3.40.nupkg.sha512"
+    }
+  }
+}
