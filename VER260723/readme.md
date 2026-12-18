@@ -283,3 +283,7 @@ CN5 (hub downstream 3) is meant for a USB expansion board (the board itself is s
 4. Sync with the host screen: you need to run the PC tool and send heartbeats. When the computer sleeps, USB activity stops, the heartbeat naturally stops, and the firmware turns the screen off about 2 seconds later — this is by design, not a fault. If the PC tool is not running at power-on and you only use the button, this screen-off logic is not triggered.
 5. Brightness is saved: it is written to flash about 3 seconds after a change; if you keep changing it quickly, the save happens after the button is released and the value has settled.
 6. Status LED behaviour: holding the button at power-on toggles LD1's blink flag (steady on or blinking) and saves it to flash, so you can pick the running indicator style you prefer.
+
+### 2.11 Firmware Download and Flashing
+
+The CH32X035 microcontroller on this mainboard must be flashed with firmware before it can work. The firmware file is in `code-firmware/`; the programming tool (WCHISPStudio), how to enter download mode (hold the BOOT button first, then connect USB power), and the full flashing steps are in [Third-Party Tools and Firmware Flashing](third-party-tools/readme.md).
